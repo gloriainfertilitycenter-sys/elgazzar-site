@@ -125,6 +125,7 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
 .works{font-size:.92rem;color:var(--muted);margin-top:8px}
 .works a{color:var(--deep);font-weight:600}
 .sched-h{margin-top:22px;font-size:1.08rem}
+.sched-h + .en{margin-top:0;margin-bottom:2px}
 .sched{list-style:none;margin-top:10px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
 .sched li{display:flex;justify-content:space-between;gap:14px;padding:11px 16px;border-top:1px solid var(--line);font-size:.95rem}
 .sched li:first-child{border-top:0}
@@ -140,6 +141,26 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
 .price small{display:block;font-size:.85rem;font-weight:400;color:rgba(255,255,255,.75);margin-top:2px}
 .crumbs{font-size:.85rem;color:var(--muted);padding-top:16px}
 .crumbs span{margin-inline:6px}
+.book-opts{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:560px){.book-opts{grid-template-columns:1fr 1fr}}
+.book-opt{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:#fff}
+.book-opt h3{font-size:1rem}
+.book-opt .price-tag{display:block;margin-top:6px;font-weight:600;color:var(--deep)}
+.book-opt .btn{width:100%;margin-top:12px}
+.book-opt.urgent{border-color:#F1D8C6;background:#FFF9F4}
+button.btn{font-family:inherit;cursor:pointer}
+.ask{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-top:10px;overflow:hidden}
+.ask > summary{cursor:pointer;padding:14px 16px;font-weight:600;color:var(--ink);display:flex;flex-wrap:wrap;
+  justify-content:space-between;gap:4px 10px;align-items:baseline}
+.ask > summary .who{font-size:.83rem;color:var(--muted);font-weight:400}
+.ask > summary::after{content:"+";margin-inline-start:auto;font-weight:700;color:var(--deep);font-size:1.15rem;line-height:1}
+.ask[open] > summary::after{content:"–"}
+.ask[open] > summary{border-bottom:1px solid var(--line)}
+.ask .ask-form{padding:0 16px 16px}
+.ask-form label{display:block;font-size:.9rem;color:var(--ink);font-weight:600;margin-bottom:6px}
+.ask-form textarea{width:100%;border:1px solid var(--line);border-radius:14px;padding:12px;font:inherit;
+  font-size:.95rem;line-height:1.7;color:var(--body);background:var(--wash);resize:vertical}
+.hint{font-size:.82rem;color:var(--muted);margin-top:8px}
 .contact-grid{display:grid;gap:14px}
 @media(min-width:760px){.contact-grid{grid-template-columns:1.15fr 1fr}}
 .phones{list-style:none;margin-top:8px}
@@ -174,7 +195,8 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
       <a href="clinics.html">العيادات</a>
       <a href="services.html" aria-current="page">الخدمات</a>
       <a href="doctors.html">الأطباء</a>
-      <a href="contact.html">تواصل معنا</a>
+      <a href="inquiries.html">استفسارات</a>
+      <a href="contact.html">تواصل</a>
     </nav>
   </div>
 </header>
@@ -200,7 +222,7 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <div class="fnav"><a href="index.html">الرئيسية</a><a href="clinics.html">العيادات</a><a href="services.html">الخدمات</a><a href="doctors.html">الأطباء</a><a href="contact.html">تواصل معنا</a><a href="terms.html">الشروط والاسترجاع</a></div>
+    <div class="fnav"><a href="index.html">الرئيسية</a><a href="clinics.html">العيادات</a><a href="services.html">الخدمات</a><a href="doctors.html">الأطباء</a><a href="inquiries.html">استفسارات</a><a href="contact.html">تواصل</a><a href="terms.html">الشروط والاسترجاع</a></div>
     <p>جلوريا: مول البستان - السياحية السادسة - وصلة دهشور - 6 أكتوبر</p>
     <p>كوينز: 242 شارع الهرم الرئيسي، أمام كايرو مول، أعلى كافيه سفاري 2000، الدور الأول، الهرم، الجيزة</p>
     <p>شركة هيث فيو لإدارة وتشغيل المنشآت والمراكز الطبية المتخصصة · سجل تجاري 300639</p>
