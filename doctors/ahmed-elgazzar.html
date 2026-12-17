@@ -125,6 +125,7 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
 .works{font-size:.92rem;color:var(--muted);margin-top:8px}
 .works a{color:var(--deep);font-weight:600}
 .sched-h{margin-top:22px;font-size:1.08rem}
+.sched-h + .en{margin-top:0;margin-bottom:2px}
 .sched{list-style:none;margin-top:10px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
 .sched li{display:flex;justify-content:space-between;gap:14px;padding:11px 16px;border-top:1px solid var(--line);font-size:.95rem}
 .sched li:first-child{border-top:0}
@@ -140,6 +141,26 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
 .price small{display:block;font-size:.85rem;font-weight:400;color:rgba(255,255,255,.75);margin-top:2px}
 .crumbs{font-size:.85rem;color:var(--muted);padding-top:16px}
 .crumbs span{margin-inline:6px}
+.book-opts{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:560px){.book-opts{grid-template-columns:1fr 1fr}}
+.book-opt{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:#fff}
+.book-opt h3{font-size:1rem}
+.book-opt .price-tag{display:block;margin-top:6px;font-weight:600;color:var(--deep)}
+.book-opt .btn{width:100%;margin-top:12px}
+.book-opt.urgent{border-color:#F1D8C6;background:#FFF9F4}
+button.btn{font-family:inherit;cursor:pointer}
+.ask{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-top:10px;overflow:hidden}
+.ask > summary{cursor:pointer;padding:14px 16px;font-weight:600;color:var(--ink);display:flex;flex-wrap:wrap;
+  justify-content:space-between;gap:4px 10px;align-items:baseline}
+.ask > summary .who{font-size:.83rem;color:var(--muted);font-weight:400}
+.ask > summary::after{content:"+";margin-inline-start:auto;font-weight:700;color:var(--deep);font-size:1.15rem;line-height:1}
+.ask[open] > summary::after{content:"–"}
+.ask[open] > summary{border-bottom:1px solid var(--line)}
+.ask .ask-form{padding:0 16px 16px}
+.ask-form label{display:block;font-size:.9rem;color:var(--ink);font-weight:600;margin-bottom:6px}
+.ask-form textarea{width:100%;border:1px solid var(--line);border-radius:14px;padding:12px;font:inherit;
+  font-size:.95rem;line-height:1.7;color:var(--body);background:var(--wash);resize:vertical}
+.hint{font-size:.82rem;color:var(--muted);margin-top:8px}
 .contact-grid{display:grid;gap:14px}
 @media(min-width:760px){.contact-grid{grid-template-columns:1.15fr 1fr}}
 .phones{list-style:none;margin-top:8px}
@@ -174,7 +195,8 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
       <a href="../clinics.html">العيادات</a>
       <a href="../services.html">الخدمات</a>
       <a href="../doctors.html" aria-current="page">الأطباء</a>
-      <a href="../contact.html">تواصل معنا</a>
+      <a href="../inquiries.html">استفسارات</a>
+      <a href="../contact.html">تواصل</a>
     </nav>
   </div>
 </header>
@@ -189,8 +211,12 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
       <p class="role">أستاذ أمراض النساء والتوليد بكلية الطب - قصر العيني، استشاري المناظير الجراحية وعلاج تأخر الإنجاب والحقن المجهري</p>
       <span class="pill">عيادة النساء والتوليد</span>
       <p class="works">بيتعامل في <a href="../gloria/index.html">مركز جلوريا للحقن المجهري</a> · <a href="../queens/index.html">مركز كوينز الطبي</a></p>
-      <h2 class="sched-h">مواعيد العيادة في جلوريا <span class="en" lang="en" style="display:inline">Gloria clinic hours</span></h2><ul class="sched"><li><span class="day">السبت، الأحد، الإثنين، الثلاثاء</span><span class="time">11 صباحًا</span></li></ul>
-      <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D8%B9%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%B1.">احجزي مع أحمد الجزار على واتساب</a><a class="btn btn-line" href="tel:+20233972223">اتصلي بالمركز</a></div>
+      <h2 class="sched-h">مواعيد العيادة في جلوريا</h2><p class="en" lang="en">Gloria clinic hours</p><ul class="sched"><li><span class="day">السبت، الأحد، الإثنين، الثلاثاء</span><span class="time">11 صباحًا</span></li></ul>
+      <h2 class="sched-h">الحجز</h2><p class="en" lang="en">Booking</p>
+      <div class="book-opts"><div class="book-opt "><h3>كشف عادي</h3><p class="en" lang="en">Standard visit</p><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81%20%D8%B9%D8%A7%D8%AF%D9%8A%20%D9%85%D8%B9%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%B1.">احجزي كشف عادي</a></div><div class="book-opt urgent"><h3>كشف مستعجل</h3><p class="en" lang="en">Urgent visit</p><a class="btn btn-line btn-book" href="https://wa.me/201033378351?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81%20%D9%85%D8%B3%D8%AA%D8%B9%D8%AC%D9%84%20%D9%85%D8%B9%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%B1.">احجزي كشف مستعجل</a></div></div>
+      <h2 class="sched-h">استفسار</h2><p class="en" lang="en">Ask a question</p>
+      <form class="ask-form" method="get" action="https://wa.me/201033378351" target="_blank" rel="noopener"><label for="ask-ahmed-elgazzar">سؤالك لـ أحمد الجزار</label><textarea id="ask-ahmed-elgazzar" name="text" rows="3">استفسار عن تحاليل أو معلومات خاصة بالنساء — أحمد الجزار: </textarea><div class="btns"><button class="btn btn-wa" type="submit">ابعتي السؤال على واتساب</button></div><p class="hint">الرسالة بتتبعت للعيادة على واتساب، ومش استشارة طبية ومش بديل عن الكشف. لو واتساب مش بيفتح عندك، انسخي النص من الخانة وابعتيه على 01033378351.</p></form>
+      <div class="btns"><a class="btn btn-line" href="tel:+20233972223">اتصلي بالمركز</a></div>
     </div>
   </div>
 </section>
@@ -212,7 +238,7 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <div class="fnav"><a href="../index.html">الرئيسية</a><a href="../clinics.html">العيادات</a><a href="../services.html">الخدمات</a><a href="../doctors.html">الأطباء</a><a href="../contact.html">تواصل معنا</a><a href="../terms.html">الشروط والاسترجاع</a></div>
+    <div class="fnav"><a href="../index.html">الرئيسية</a><a href="../clinics.html">العيادات</a><a href="../services.html">الخدمات</a><a href="../doctors.html">الأطباء</a><a href="../inquiries.html">استفسارات</a><a href="../contact.html">تواصل</a><a href="../terms.html">الشروط والاسترجاع</a></div>
     <p>جلوريا: مول البستان - السياحية السادسة - وصلة دهشور - 6 أكتوبر</p>
     <p>كوينز: 242 شارع الهرم الرئيسي، أمام كايرو مول، أعلى كافيه سفاري 2000، الدور الأول، الهرم، الجيزة</p>
     <p>شركة هيث فيو لإدارة وتشغيل المنشآت والمراكز الطبية المتخصصة · سجل تجاري 300639</p>
