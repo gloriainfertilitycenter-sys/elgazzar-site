@@ -3,15 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>الشروط والأحكام وسياسة الاسترجاع | أ.د. أحمد الجزار</title>
+<title>الشروط والأحكام وسياسة الاسترجاع | مجموعة الجزار الطبية</title>
 <meta name="description" content="شروط الحجز والدفع أونلاين وسياسة الاسترجاع.">
 <meta name="theme-color" content="#29ABE2">
-<meta property="og:title" content="الشروط والأحكام وسياسة الاسترجاع | أ.د. أحمد الجزار">
+<meta property="og:title" content="الشروط والأحكام وسياسة الاسترجاع | مجموعة الجزار الطبية">
 <meta property="og:description" content="شروط الحجز والدفع أونلاين وسياسة الاسترجاع.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
-<link rel="icon" href="assets/icon.png">
-<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="icon" href="assets/mark.png">
+<link rel="apple-touch-icon" href="assets/mark.png">
+<meta property="og:image" content="https://gloriainfertilitycenter-sys.github.io/elgazzar-site/assets/avatar.png">
 <style>
 :root{
   --sky:#29ABE2;--blue:#2E8FCC;--deep:#125C86;--navy:#0E3348;
@@ -45,17 +46,19 @@ ul,ol{margin:0;padding:0}
 .lead{font-size:1.02rem;margin-top:10px;max-width:36em}
 .site-header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;min-height:60px;padding-block:9px}
-.brand{display:flex;align-items:center;gap:9px}
-.brand img{height:40px;width:auto;border-radius:8px}
-.brand span{color:var(--ink);font-weight:600;font-size:.95rem;line-height:1.3}
-.brand span small{display:block;font-weight:400;font-size:.72rem;color:var(--muted);letter-spacing:.02em}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-mark{width:42px;height:42px;border-radius:50%;object-fit:cover;object-position:50% 22%;flex:0 0 auto;
+  box-shadow:0 0 0 2px #fff,0 0 0 3px var(--line)}
+.brand-text{display:flex;flex-direction:column;line-height:1.25}
+.brand-en{color:var(--ink);font-weight:700;font-size:.92rem;letter-spacing:-.01em;direction:ltr;text-align:right}
+.brand-ar{color:var(--muted);font-size:.74rem;margin-top:1px}
 .brand:hover{text-decoration:none}
 nav.main{margin-inline-start:auto;display:flex;flex-wrap:nowrap;gap:2px 16px;font-size:.88rem}
 @media(max-width:779px){nav.main{width:100%;margin-inline-start:0;justify-content:space-between;gap:2px 6px;font-size:.8rem}}
+@media(max-width:400px){nav.main{font-size:.75rem}}
 nav.main a{color:var(--ink);padding:4px 2px;border-bottom:2px solid transparent}
 nav.main a:hover{text-decoration:none;border-bottom-color:var(--sky)}
 nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--green);font-weight:600}
-@media(max-width:400px){nav.main{font-size:.75rem}}
 .hero{background:linear-gradient(155deg,#0B2A3D 0%,#125C86 58%,#2E8FCC 100%);color:#fff;padding:34px 0 36px}
 .hero-grid{display:grid;gap:24px;align-items:center}
 @media(min-width:780px){.hero-grid{grid-template-columns:1fr 260px;gap:36px}}
@@ -63,12 +66,10 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
 @media(min-width:780px){.hero h1{font-size:2.35rem}}
 .hero .kicker{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.02em;color:#DFF3E6;
   background:rgba(47,163,75,.28);border:1px solid rgba(120,220,150,.4);border-radius:999px;padding:3px 12px}
-.hero .h1-sub{display:block;font-size:1.02rem;font-weight:500;color:rgba(255,255,255,.9);margin-top:10px;line-height:1.55}
 .hero .en{color:rgba(255,255,255,.72);margin-top:10px;text-transform:none;letter-spacing:.02em;font-size:.95rem;font-weight:500}
 .hero .lead{color:rgba(255,255,255,.92)}
 .hero-portrait{width:100%;max-width:250px;aspect-ratio:1/1;object-fit:cover;border-radius:50%;margin-inline:auto;
   background:var(--wash);box-shadow:0 0 0 6px rgba(255,255,255,.14),0 24px 50px -22px rgba(0,0,0,.6)}
-.hero-lockup{height:120px;width:auto;margin-bottom:18px}
 .hero-note{margin-top:18px;font-size:.92rem;color:rgba(255,255,255,.88);border-inline-start:3px solid var(--green);padding-inline-start:10px}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;
@@ -89,8 +90,20 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
 .card h3{margin-bottom:6px}
 .card p{font-size:.94rem}
 .card > .en{text-align:right;text-transform:none;letter-spacing:.02em;font-size:.82rem;font-weight:600}
-.clinic{display:grid;gap:12px}
-@media(min-width:760px){.clinic{grid-template-columns:1fr auto;align-items:center}}
+.clinics{display:grid;gap:16px}
+@media(min-width:820px){.clinics{grid-template-columns:1fr 1fr}}
+.clinic-card{display:flex;flex-direction:column;gap:12px;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius-lg);padding:20px;box-shadow:var(--shadow-sm)}
+.clinic-head{display:flex;gap:14px;align-items:center}
+.clinic-logo{width:62px;height:62px;object-fit:contain;border-radius:16px;background:#fff;
+  box-shadow:0 0 0 1px var(--line);flex:0 0 auto}
+.clinic-head h3{margin:0}
+.clinic-card .btns{margin-top:auto}
+.clinic-card .team-line{font-size:.9rem;color:var(--muted)}
+.branch + .branch{margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.branch h4{margin:0;font-size:.98rem;color:var(--ink);font-weight:600}
+.branch p{font-size:.95rem;margin-top:4px}
+.branch .maplink{display:inline-block;margin-top:8px;font-size:.88rem;font-weight:600}
 .doc{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);
   border-radius:var(--radius);padding:14px;box-shadow:var(--shadow-sm);color:inherit}
 .doc:hover{text-decoration:none;border-color:#BFE0F2;box-shadow:var(--shadow)}
@@ -109,7 +122,9 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
 .portrait{width:100%;max-width:250px;aspect-ratio:1/1;object-fit:cover;border-radius:50%;margin-inline:auto;
   background:var(--wash);box-shadow:0 0 0 1px var(--line),var(--shadow)}
 .profile .role{font-size:1rem;color:var(--ink);margin-top:10px;font-weight:500}
-.sched-h{margin-top:24px;font-size:1.08rem}
+.works{font-size:.92rem;color:var(--muted);margin-top:8px}
+.works a{color:var(--deep);font-weight:600}
+.sched-h{margin-top:22px;font-size:1.08rem}
 .sched{list-style:none;margin-top:10px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
 .sched li{display:flex;justify-content:space-between;gap:14px;padding:11px 16px;border-top:1px solid var(--line);font-size:.95rem}
 .sched li:first-child{border-top:0}
@@ -153,12 +168,12 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
      ================================================================== -->
 <header class="site-header">
   <div class="wrap bar">
-    <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="40" height="40"><span>أ.د. أحمد الجزار<small>أمراض النساء والتوليد والحقن المجهري</small></span></a>
+    <a class="brand" href="index.html"><img class="brand-mark" src="assets/doctors/ahmed-elgazzar.jpg" alt="د. أحمد الجزار" width="42" height="42"><span class="brand-text"><span class="brand-en" lang="en">Elgazzar Medical Group</span><span class="brand-ar">مجموعة الجزار الطبية</span></span></a>
     <nav class="main" aria-label="التنقل الرئيسي">
       <a href="index.html">الرئيسية</a>
-      <a href="gloria/index.html">عيادة جلوريا</a>
-      <a href="gloria/services.html">الخدمات</a>
-      <a href="gloria/doctors.html">الأطباء</a>
+      <a href="clinics.html">العيادات</a>
+      <a href="services.html">الخدمات</a>
+      <a href="doctors.html">الأطباء</a>
       <a href="contact.html">تواصل معنا</a>
     </nav>
   </div>
@@ -178,11 +193,11 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <div class="fnav"><a href="index.html">الرئيسية</a><a href="gloria/index.html">عيادة جلوريا</a><a href="gloria/services.html">الخدمات</a><a href="gloria/doctors.html">الأطباء</a><a href="contact.html">تواصل معنا</a><a href="terms.html">الشروط والاسترجاع</a></div>
-    <p>مول البستان، السياحية السادسة، وصلة دهشور، 6 أكتوبر، الجيزة، مصر</p>
-    <p class="en" lang="en" style="text-align:right">Mall El-Bustan, El-Seyahiya El-Sadesa, Waslet Dahshur Rd, 6th of October City, Giza, Egypt</p>
+    <div class="fnav"><a href="index.html">الرئيسية</a><a href="clinics.html">العيادات</a><a href="services.html">الخدمات</a><a href="doctors.html">الأطباء</a><a href="contact.html">تواصل معنا</a><a href="terms.html">الشروط والاسترجاع</a></div>
+    <p>جلوريا: مول البستان - السياحية السادسة - وصلة دهشور - 6 أكتوبر</p>
+    <p>كوينز: 242 شارع الهرم الرئيسي، أمام كايرو مول، أعلى كافيه سفاري 2000، الدور الأول، الهرم، الجيزة</p>
     <p>شركة هيث فيو لإدارة وتشغيل المنشآت والمراكز الطبية المتخصصة · سجل تجاري 300639</p>
-    <p class="flegal">© 2026 أ.د. أحمد الجزار. جميع الحقوق محفوظة.</p>
+    <p class="flegal">© 2026 مجموعة الجزار الطبية — Elgazzar Medical Group. جميع الحقوق محفوظة.</p>
   </div>
 </footer>
 </body>
