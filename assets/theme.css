@@ -115,8 +115,8 @@ html[lang="en"] .hero h1{line-height:1.1;font-size:clamp(2.2rem,4.4vw,3.4rem)}
 .hero .lead{color:#C7C0B1;font-size:clamp(1rem,1.3vw,1.1rem);line-height:2;max-width:33em}
 .hero-note{margin-top:26px;font-size:.86rem;color:#9A958A;max-width:30em}
 .hero-media{position:relative}
-.hero-media img{width:100%;height:auto;object-fit:cover;aspect-ratio:5/6;border-radius:2px}
-@media(max-width:939px){.hero-media img{aspect-ratio:4/3}}
+.hero-media img{width:100%;height:auto;object-fit:cover;aspect-ratio:1;border-radius:2px}
+
 .hero-breadcrumb{font-size:.82rem;color:#8C887E;margin-bottom:26px;display:flex;gap:10px;flex-wrap:wrap}
 .hero-breadcrumb a{color:#B7B1A4}
 .hero-breadcrumb a:hover{color:var(--gold)}
@@ -147,7 +147,7 @@ html[dir="rtl"] .sec-head .en-sub{text-align:right}
 @media(min-width:820px){.inst-grid{grid-template-columns:1fr 1fr}}
 .inst{display:flex;flex-direction:column}
 .inst-media{overflow:hidden;background:var(--cream)}
-.inst-media img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.inst-media img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;transition:transform .6s ease}
 .inst:hover .inst-media img{transform:scale(1.03)}
 .inst-body{padding-top:24px;border-top:1px solid var(--line);margin-top:0}
 .inst-label{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);font-weight:600}
