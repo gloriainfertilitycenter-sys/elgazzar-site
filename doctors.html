@@ -67,7 +67,7 @@ ul,ol{margin:0;padding:0}
 .brand-ar{color:var(--muted);font-size:.74rem;margin-top:1px}
 .brand:hover{text-decoration:none}
 nav.main{margin-inline-start:auto;display:flex;flex-wrap:nowrap;gap:2px 16px;font-size:.88rem}
-@media(max-width:779px){nav.main{width:100%;margin-inline-start:0;justify-content:space-between;gap:2px 6px;font-size:.8rem}}
+@media(max-width:779px){nav.main{width:100%;margin-inline-start:0;justify-content:space-between;gap:3px 6px;font-size:.8rem;flex-wrap:wrap;row-gap:4px}}
 @media(max-width:400px){nav.main{font-size:.75rem}}
 nav.main a{color:var(--ink);padding:4px 2px;border-bottom:2px solid transparent}
 nav.main a:hover{text-decoration:none;border-bottom-color:var(--sky)}
@@ -83,6 +83,7 @@ nav.main a[aria-current="page"]{color:var(--deep);border-bottom-color:var(--gree
 .lang{margin-inline-start:auto;display:inline-flex;align-items:center;border:1px solid var(--green);border-radius:999px;padding:5px 12px;font-size:.85rem;font-weight:600;color:var(--green-deep);background:var(--mint);text-decoration:none;white-space:nowrap;line-height:1.6}
 @media(max-width:779px){.brand{flex:1 1 auto;min-width:0}.brand-text{min-width:0}.brand-en{font-size:.95rem}.brand-ar{font-size:.78rem}.lang{padding:4px 10px;font-size:.78rem}nav.main{font-size:.78rem;gap:2px 6px;overflow-x:auto;-webkit-overflow-scrolling:touch}}
 @media(max-width:390px){nav.main{font-size:.72rem;gap:2px 4px}}
+@media(max-width:779px){html[lang="en"] nav.main{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;column-gap:10px;row-gap:6px}}
 .lang:hover{text-decoration:none;border-color:var(--green);color:var(--green-deep);background:var(--mint)}
 @media(max-width:779px){nav.main{margin-top:6px}}
 html[lang="en"] .en{display:none}
@@ -223,6 +224,7 @@ button.btn{font-family:inherit;cursor:pointer}
       <a href="index.html">الرئيسية</a>
       <a href="clinics.html">العيادات</a>
       <a href="services.html">الخدمات</a>
+      <a href="conditions.html">الحالات</a>
       <a href="doctors.html" aria-current="page">الأطباء</a>
       <a href="inquiries.html">استفسارات</a>
       <a href="contact.html">تواصل</a>
@@ -280,7 +282,7 @@ button.btn{font-family:inherit;cursor:pointer}
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <div class="fnav"><a href="index.html">الرئيسية</a><a href="clinics.html">العيادات</a><a href="services.html">الخدمات</a><a href="doctors.html">الأطباء</a><a href="inquiries.html">استفسارات</a><a href="contact.html">تواصل</a><a href="conditions.html">الحالات</a><a href="terms.html">الشروط والاسترجاع</a></div>
+    <div class="fnav"><a href="index.html">الرئيسية</a><a href="clinics.html">العيادات</a><a href="services.html">الخدمات</a><a href="conditions.html">الحالات</a><a href="doctors.html">الأطباء</a><a href="inquiries.html">استفسارات</a><a href="contact.html">تواصل</a><a href="conditions.html">الحالات</a><a href="terms.html">الشروط والاسترجاع</a></div>
     <p>جلوريا: مول البستان - السياحية السادسة - وصلة دهشور - 6 أكتوبر</p>
     <p>كوينز: 242 شارع الهرم الرئيسي، أمام كايرو مول، أعلى كافيه سفاري 2000، الدور الأول، الهرم، الجيزة</p>
     <p>شركة هيث فيو لإدارة وتشغيل المنشآت والمراكز الطبية المتخصصة · سجل تجاري 300639</p>
