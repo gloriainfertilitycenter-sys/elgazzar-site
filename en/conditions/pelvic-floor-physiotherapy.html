@@ -213,10 +213,11 @@ button.btn{font-family:inherit;cursor:pointer}
 <body>
 <!-- ==================================================================
      BOOKING LINK SLOT / مكان رابط الحجز
-     أزرار الحجز (.btn-book) بتروح دلوقتي على واتساب:
-       https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20
-     لما صفحة الحجز والدفع تبقى جاهزة: بدّل BOOKING_URL في build.py
-     (سطر واحد بيغذّي كل الصفحات)، أو بدّل الـ href في كل زرار .btn-book.
+     أزرار الحجز (.btn-book) بتفتح واتساب العيادة اللي المريضة تختارها:
+       مركز جلوريا للحقن المجهري: https://wa.me/201033378351
+       مركز كوينز الطبي:          https://wa.me/201013270188
+     كل زرار حجز في صفحة عامة بيطلع نسختين، واحدة لكل عيادة.
+     صفحة العيادة نفسها (gloria/ و queens/) بتستخدم رقمها بس.
      ================================================================== -->
 <header class="site-header">
   <div class="wrap bar">
@@ -240,7 +241,7 @@ button.btn{font-family:inherit;cursor:pointer}
     <p class="lead">Pelvic floor physiotherapy helps with cases such as weak pelvic muscles, urine leakage and pelvic pain. It starts with an assessment, then an exercise plan and follow-up. The service is available at the group, and booking is through the clinic.</p>
     <div class="grid" style="margin-top:22px">
       <div class="card"><h3>What the visit covers</h3><ul class="creds"><li>A first visit that covers the complaint and your history, with an assessment suited to the case.</li><li>An exercise plan and regular follow-up.</li><li>Booking and questions through the clinic.</li></ul></div>
-      <div class="card"><h3>When to book</h3><p>If you have urine leakage, pelvic pain or you have recently given birth, contact the clinic to book an assessment.</p><div class="btns" style="margin-top:12px"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20Book a consultation</a></div></div>
+      <div class="card"><h3>When to book</h3><p>If you have urine leakage, pelvic pain or you have recently given birth, contact the clinic to book an assessment.</p><div class="btns" style="margin-top:12px"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20Book">a consultation — Gloria</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20Book">a consultation — Queens</a></div></div>
     </div>
   </div>
 </section>

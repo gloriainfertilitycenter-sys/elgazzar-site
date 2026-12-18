@@ -213,10 +213,11 @@ button.btn{font-family:inherit;cursor:pointer}
 <body>
 <!-- ==================================================================
      BOOKING LINK SLOT / مكان رابط الحجز
-     أزرار الحجز (.btn-book) بتروح دلوقتي على واتساب:
-       https://wa.me/201033378351?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%0A%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%3A%20%D8%AF.%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%B1%0A%D8%A7%D9%84%D8%A7%D8%B3%D9%85%3A%20%0A%D8%A7%D9%84%D8%AA%D9%84%D9%8A%D9%81%D9%88%D9%86%3A%20%0A%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D9%84%D9%8A%20%D9%8A%D9%86%D8%A7%D8%B3%D8%A8%D9%86%D9%8A%3A%20
-     لما صفحة الحجز والدفع تبقى جاهزة: بدّل BOOKING_URL في build.py
-     (سطر واحد بيغذّي كل الصفحات)، أو بدّل الـ href في كل زرار .btn-book.
+     أزرار الحجز (.btn-book) بتفتح واتساب العيادة اللي المريضة تختارها:
+       مركز جلوريا للحقن المجهري: https://wa.me/201033378351
+       مركز كوينز الطبي:          https://wa.me/201013270188
+     كل زرار حجز في صفحة عامة بيطلع نسختين، واحدة لكل عيادة.
+     صفحة العيادة نفسها (gloria/ و queens/) بتستخدم رقمها بس.
      ================================================================== -->
 <header class="site-header">
   <div class="wrap bar">
@@ -240,7 +241,7 @@ button.btn{font-family:inherit;cursor:pointer}
     <p class="lead">الحقن المجهري وأطفال الأنابيب رحلة ليها مراحل، وكل مرحلة ليها تحضير ومتابعة. بنشرح المراحل قبل ما تبدأي، وإيه اللي متوقع في كل واحدة، وإيه اللي بيتحدد على حسب حالتك.</p>
     <div class="grid" style="margin-top:22px">
       <div class="card"><h3>إيه اللي بيحصل في الكشف</h3><ul class="creds"><li>مراجعة الملف والتحاليل قبل بداية أي دورة علاج.</li><li>شرح التحضير والمراحل والمتابعة خطوة بخطوة.</li><li>متابعة مع الفريق الطبي خلال الرحلة.</li></ul></div>
-      <div class="card"><h3>امتى تحجزي</h3><p>لو بتفكري في الحقن المجهري أو أطفال الأنابيب، ابدئي باستشارة لمناقشة حالتك.</p><div class="btns" style="margin-top:12px"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%0A%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%3A%20%D8%AF.%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%B1%0A%D8%A7%D9%84%D8%A7%D8%B3%D9%85%3A%20%0A%D8%A7%D9%84%D8%AA%D9%84%D9%8A%D9%81%D9%88%D9%86%3A%20%0A%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D9%84%D9%8A%20%D9%8A%D9%86%D8%A7%D8%B3%D8%A8%D9%86%D9%8A%3A%20احجزي كشف</a></div></div>
+      <div class="card"><h3>امتى تحجزي</h3><p>لو بتفكري في الحقن المجهري أو أطفال الأنابيب، ابدئي باستشارة لمناقشة حالتك.</p><div class="btns" style="margin-top:12px"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%0A%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%3A%20%D8%AF.%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%B1%0A%D8%A7%D9%84%D8%A7%D8%B3%D9%85%3A%20%0A%D8%A7%D9%84%D8%AA%D9%84%D9%8A%D9%81%D9%88%D9%86%3A%20%0A%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D9%84%D9%8A%20%D9%8A%D9%86%D8%A7%D8%B3%D8%A8%D9%86%D9%8A%3A%20">احجزي كشف — جلوريا</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%D8%A9%20%D8%A3%D8%AD%D8%AC%D8%B2%0A%D8%A7%D9%84%D8%AF%D9%83%D8%AA%D9%88%D8%B1%3A%20%D8%AF.%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%B1%0A%D8%A7%D9%84%D8%A7%D8%B3%D9%85%3A%20%0A%D8%A7%D9%84%D8%AA%D9%84%D9%8A%D9%81%D9%88%D9%86%3A%20%0A%D8%A7%D9%84%D9%8A%D9%88%D9%85%20%D8%A7%D9%84%D9%84%D9%8A%20%D9%8A%D9%86%D8%A7%D8%B3%D8%A8%D9%86%D9%8A%3A%20">احجزي كشف — كوينز</a></div></div>
     </div>
   </div>
 </section>
@@ -250,18 +251,18 @@ button.btn{font-family:inherit;cursor:pointer}
     <div class="grid"><a class="doc" href="../doctors/ahmed-elgazzar.html">
   <img src="../assets/doctors/ahmed-elgazzar.jpg" alt="صورة أحمد الجزار" width="74" height="74" loading="lazy">
   <span class="doc-body"><span class="name">أ.د. أحمد الجزار</span><span class="role">أستاذ أمراض النساء والتوليد بكلية الطب - قصر العيني، استشاري المناظير الجراحية وعلاج تأخر الإنجاب والحقن المجهري</span><span class="pill">عيادة النساء والتوليد</span><span class="more">الملف والمواعيد</span></span>
-</a><a class="doc" href="../doctors/ahmed-abdelwahab.html">
-  <img src="../assets/doctors/ahmed-abdelwahab.jpg" alt="صورة أحمد عبدالوهاب" width="74" height="74" loading="lazy">
-  <span class="doc-body"><span class="name">د. أحمد عبدالوهاب</span><span class="role">أخصائي جراحات النساء والتوليد وتأخر الإنجاب والحقن المجهري</span><span class="pill">عيادة النساء والتوليد</span><span class="more">الملف والمواعيد</span></span>
+</a><a class="doc" href="../doctors/mohamed-adel.html">
+  <img src="../assets/doctors/mohamed-adel.jpg" alt="صورة محمد عادل" width="74" height="74" loading="lazy">
+  <span class="doc-body"><span class="name">د. محمد عادل</span><span class="role">استشاري أمراض النساء والتوليد وتأخر الإنجاب وحقن مجهري</span><span class="pill">عيادة النساء والتوليد</span><span class="more">الملف والمواعيد</span></span>
 </a><a class="doc" href="../doctors/mostafa-salah.html">
   <img src="../assets/doctors/mostafa-salah.jpg" alt="صورة مصطفي صلاح" width="74" height="74" loading="lazy">
   <span class="doc-body"><span class="name">د. مصطفي صلاح</span><span class="role">استشاري جراحات النساء والتوليد وتأخر الإنجاب والحقن المجهري</span><span class="pill">عيادة النساء والتوليد</span><span class="more">الملف والمواعيد</span></span>
 </a><a class="doc" href="../doctors/mostafa-hussein.html">
   <img src="../assets/doctors/mostafa-hussein.jpg" alt="صورة مصطفي حسين" width="74" height="74" loading="lazy">
   <span class="doc-body"><span class="name">د. مصطفي حسين</span><span class="role">أخصائي أمراض النساء والتوليد وتأخر الإنجاب والمناظير وحقن مجهري</span><span class="pill">عيادة النساء والتوليد</span><span class="more">الملف والمواعيد</span></span>
-</a><a class="doc" href="../doctors/mohamed-adel.html">
-  <img src="../assets/doctors/mohamed-adel.jpg" alt="صورة محمد عادل" width="74" height="74" loading="lazy">
-  <span class="doc-body"><span class="name">د. محمد عادل</span><span class="role">استشاري أمراض النساء والتوليد وتأخر الإنجاب وحقن مجهري</span><span class="pill">عيادة النساء والتوليد</span><span class="more">الملف والمواعيد</span></span>
+</a><a class="doc" href="../doctors/ahmed-abdelwahab.html">
+  <img src="../assets/doctors/ahmed-abdelwahab.jpg" alt="صورة أحمد عبدالوهاب" width="74" height="74" loading="lazy">
+  <span class="doc-body"><span class="name">د. أحمد عبدالوهاب</span><span class="role">أخصائي جراحات النساء والتوليد وتأخر الإنجاب والحقن المجهري</span><span class="pill">عيادة النساء والتوليد</span><span class="more">الملف والمواعيد</span></span>
 </a></div>
   </div>
 </section>

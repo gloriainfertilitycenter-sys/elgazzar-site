@@ -213,10 +213,11 @@ button.btn{font-family:inherit;cursor:pointer}
 <body>
 <!-- ==================================================================
      BOOKING LINK SLOT / مكان رابط الحجز
-     أزرار الحجز (.btn-book) بتروح دلوقتي على واتساب:
-       https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20
-     لما صفحة الحجز والدفع تبقى جاهزة: بدّل BOOKING_URL في build.py
-     (سطر واحد بيغذّي كل الصفحات)، أو بدّل الـ href في كل زرار .btn-book.
+     أزرار الحجز (.btn-book) بتفتح واتساب العيادة اللي المريضة تختارها:
+       مركز جلوريا للحقن المجهري: https://wa.me/201033378351
+       مركز كوينز الطبي:          https://wa.me/201013270188
+     كل زرار حجز في صفحة عامة بيطلع نسختين، واحدة لكل عيادة.
+     صفحة العيادة نفسها (gloria/ و queens/) بتستخدم رقمها بس.
      ================================================================== -->
 <header class="site-header">
   <div class="wrap bar">
@@ -243,16 +244,16 @@ button.btn{font-family:inherit;cursor:pointer}
   <div class="branch"><h4>6th of October branch</h4><p>Al Bustan Mall - Sixth Touristic Zone - Dahshour link road - 6th of October</p></div>
   
   <span class="pill">His hours at Gloria: Saturday, Sunday, Monday and Tuesday, from 11 am</span>
-  <div class="btns"><a class="btn btn-line" href="gloria/index.html">Gloria clinic</a></div>
+  <div class="btns"><a class="btn btn-line" href="gloria/index.html">Gloria clinic</a><a class="btn btn-wa" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Gloria</a></div>
 </article><article class="clinic-card">
   <div class="clinic-head"><img class="clinic-logo" src="../assets/queens.png" alt="Logo: Queens Medical Center" width="62" height="62">
     <div><h3>Queens Medical Center</h3><p class="en" lang="en">Queens Medical Center</p></div></div>
   <div class="branch"><h4>Haram branch</h4><p>242 Main Haram Street, opposite Cairo Mall, above Safari 2000 Cafe, first floor, Haram, Giza</p></div>
   <p class="team-line">The same team of Gloria doctors</p>
   <span class="pill">Booking: 0233972223</span>
-  <div class="btns"><a class="btn btn-line" href="queens/index.html">Queens clinic</a></div>
+  <div class="btns"><a class="btn btn-line" href="queens/index.html">Queens clinic</a><a class="btn btn-wa" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Queens</a></div>
 </article></div>
-    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book on WhatsApp</a><a class="btn btn-line" href="doctors.html">Doctors and their hours</a></div>
+    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Gloria</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Queens</a><a class="btn btn-line" href="doctors.html">Doctors and their hours</a></div>
   </div>
 </section>
 <section class="sec wash">
@@ -263,8 +264,8 @@ button.btn{font-family:inherit;cursor:pointer}
 <div class="branch"><h4>Gloria Infertility Center</h4><p>Al Bustan Mall - Sixth Touristic Zone - Dahshour link road - 6th of October</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Mall%20El-Bustan%2C%20Waslet%20Dahshur%20Rd%2C%206th%20of%20October%20City%2C%20Giza">Open the location in Maps</a></div><div class="branch"><h4>Queens Medical Center</h4><p>242 Main Haram Street, opposite Cairo Mall, above Safari 2000 Cafe, first floor, Haram, Giza</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=242%20Haram%20Street%2C%20opposite%20Cairo%20Mall%2C%20Haram%2C%20Giza">Open the location in Maps</a></div>  </div>
   <div class="card"><h3>Phone and WhatsApp <span class="en" lang="en">Phone &amp; WhatsApp</span></h3>
     <ul class="phones"><li><a href="tel:+20233972223">0233972223</a></li><li><a href="tel:+20233972224">0233972224</a></li><li><a href="tel:+20233972225">0233972225</a></li><li><a href="tel:+20233972226">0233972226</a></li></ul>
-    <p style="margin-top:10px">WhatsApp: <a href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">01033378351</a></p>
-    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book on WhatsApp</a></div>
+    <p style="margin-top:10px">WhatsApp: Gloria <a href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">01033378351</a> · Queens <a href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">01013270188</a></p>
+    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Gloria</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Queens</a></div>
   </div>
 </div>
 

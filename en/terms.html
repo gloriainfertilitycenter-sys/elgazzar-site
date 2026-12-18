@@ -213,10 +213,11 @@ button.btn{font-family:inherit;cursor:pointer}
 <body>
 <!-- ==================================================================
      BOOKING LINK SLOT / مكان رابط الحجز
-     أزرار الحجز (.btn-book) بتروح دلوقتي على واتساب:
-       https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20
-     لما صفحة الحجز والدفع تبقى جاهزة: بدّل BOOKING_URL في build.py
-     (سطر واحد بيغذّي كل الصفحات)، أو بدّل الـ href في كل زرار .btn-book.
+     أزرار الحجز (.btn-book) بتفتح واتساب العيادة اللي المريضة تختارها:
+       مركز جلوريا للحقن المجهري: https://wa.me/201033378351
+       مركز كوينز الطبي:          https://wa.me/201013270188
+     كل زرار حجز في صفحة عامة بيطلع نسختين، واحدة لكل عيادة.
+     صفحة العيادة نفسها (gloria/ و queens/) بتستخدم رقمها بس.
      ================================================================== -->
 <header class="site-header">
   <div class="wrap bar">
@@ -242,7 +243,7 @@ button.btn{font-family:inherit;cursor:pointer}
       <div class="card legal"><h3>Terms and conditions <span class="en" lang="en">Terms</span></h3><ol><li>The online consultation gives a first medical opinion and an explanation of the steps. It is not a substitute for being seen at the centre or for emergency care.</li><li>In an emergency you must go to the nearest hospital straight away.</li><li>Hours are confirmed on WhatsApp, and the consultation starts at the agreed time.</li><li>Prices shown are in Egyptian pounds and may change; the price that applies is the one confirmed at the time of booking.</li><li>Content on this site describes the services and is not a substitute for consulting the doctor.</li></ol></div>
       <div class="card legal"><h3>Refund policy <span class="en" lang="en">Refunds</span></h3><ol><li>If the consultation is cancelled by the centre, or the doctor is not available, the amount is refunded in full.</li><li>If the patient cancels at least 24 hours before the appointment, she gets a full refund or a reschedule.</li><li>If the cancellation is less than 24 hours before the appointment, one reschedule is possible without a refund.</li><li>Refunds go back to the same payment method, within 5 to 10 working days.</li><li>For any refund request or inquiry, message us on WhatsApp or call the centre numbers.</li></ol></div>
     </div>
-    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Message us on WhatsApp</a></div>
+    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Gloria</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Queens</a></div>
   </div>
 </section>
 </main>

@@ -213,10 +213,11 @@ button.btn{font-family:inherit;cursor:pointer}
 <body>
 <!-- ==================================================================
      BOOKING LINK SLOT / مكان رابط الحجز
-     أزرار الحجز (.btn-book) بتروح دلوقتي على واتساب:
-       https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20
-     لما صفحة الحجز والدفع تبقى جاهزة: بدّل BOOKING_URL في build.py
-     (سطر واحد بيغذّي كل الصفحات)، أو بدّل الـ href في كل زرار .btn-book.
+     أزرار الحجز (.btn-book) بتفتح واتساب العيادة اللي المريضة تختارها:
+       مركز جلوريا للحقن المجهري: https://wa.me/201033378351
+       مركز كوينز الطبي:          https://wa.me/201013270188
+     كل زرار حجز في صفحة عامة بيطلع نسختين، واحدة لكل عيادة.
+     صفحة العيادة نفسها (gloria/ و queens/) بتستخدم رقمها بس.
      ================================================================== -->
 <header class="site-header">
   <div class="wrap bar">
@@ -245,11 +246,11 @@ button.btn{font-family:inherit;cursor:pointer}
       <p class="works">Works at <a href="../gloria/index.html">Gloria Infertility Center</a> · <a href="../queens/index.html">Queens Medical Center</a></p>
       <h2 class="sched-h">Clinic hours at Gloria</h2><p class="en" lang="en">Gloria clinic hours</p><ul class="sched"><li><span class="day">Saturday and Tuesday</span><span class="time">at 12</span></li></ul>
       <h2 class="sched-h">Booking</h2><p class="en" lang="en">Booking</p>
-      <div class="book-opts"><div class="book-opt "><h3>Standard appointment</h3><p class="en" lang="en">Standard visit</p><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Mazhar%20Ashour%0AAppointment%20type%3A%20Standard%20appointment%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book Standard appointment</a></div><div class="book-opt urgent"><h3>Urgent appointment</h3><p class="en" lang="en">Urgent visit</p><a class="btn btn-line btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Mazhar%20Ashour%0AAppointment%20type%3A%20Urgent%20appointment%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book Urgent appointment</a></div></div>
+      <div class="book-opts"><div class="book-opt "><h3>Standard appointment</h3><p class="en" lang="en">Standard visit</p><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Mazhar%20Ashour%0AAppointment%20type%3A%20Standard%20appointment%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Standard — Gloria</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Mazhar%20Ashour%0AAppointment%20type%3A%20Standard%20appointment%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Standard — Queens</a></div><div class="book-opt urgent"><h3>Urgent appointment</h3><p class="en" lang="en">Urgent visit</p><a class="btn btn-line btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Mazhar%20Ashour%0AAppointment%20type%3A%20Urgent%20appointment%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Urgent — Gloria</a><a class="btn btn-line btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Mazhar%20Ashour%0AAppointment%20type%3A%20Urgent%20appointment%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Urgent — Queens</a></div></div>
       <!-- BOOKING FORM SLOT / where the booking form goes: set BOOKING_FORM_EMBED in build.py and it appears here, next to the WhatsApp buttons, on every doctor page. --><div class="book-form-slot" hidden></div>
       <h2 class="sched-h">Inquiry</h2><p class="en" lang="en">Ask a question</p>
       <form class="ask-form" method="get" action="https://wa.me/201033378351" target="_blank" rel="noopener"><label for="ask-mazhar-ashour">Your question for Mazhar Ashour</label><textarea id="ask-mazhar-ashour" name="text" rows="3">A question about lab tests or women's health information - Mazhar Ashour
-</textarea><div class="btns"><button class="btn btn-wa" type="submit">Send the question on WhatsApp</button></div><p class="hint">The message goes to the clinic on WhatsApp. It is not a medical consultation and not a substitute for being seen. If WhatsApp does not open for you, copy the text from the box and send it to 01033378351.</p></form>
+</textarea><div class="btns"><button class="btn btn-wa" type="submit" formaction="https://wa.me/201033378351">Send the question on WhatsApp — جلوريا</button><button class="btn btn-wa" type="submit" formaction="https://wa.me/201013270188">Send the question on WhatsApp — كوينز</button></div><p class="hint">The message goes to the clinic on WhatsApp. It is not a medical consultation and not a substitute for being seen. If WhatsApp does not open for you, copy the text from the box and send it to 01033378351 (Gloria) or 01013270188 (Queens).</p></form>
       <div class="btns"><a class="btn btn-line" href="tel:+20233972223">Call the centre</a></div>
     </div>
   </div>
@@ -262,8 +263,8 @@ button.btn{font-family:inherit;cursor:pointer}
 <div class="branch"><h4>Gloria Infertility Center</h4><p>Al Bustan Mall - Sixth Touristic Zone - Dahshour link road - 6th of October</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Mall%20El-Bustan%2C%20Waslet%20Dahshur%20Rd%2C%206th%20of%20October%20City%2C%20Giza">Open the location in Maps</a></div><div class="branch"><h4>Queens Medical Center</h4><p>242 Main Haram Street, opposite Cairo Mall, above Safari 2000 Cafe, first floor, Haram, Giza</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=242%20Haram%20Street%2C%20opposite%20Cairo%20Mall%2C%20Haram%2C%20Giza">Open the location in Maps</a></div>  </div>
   <div class="card"><h3>Phone and WhatsApp <span class="en" lang="en">Phone &amp; WhatsApp</span></h3>
     <ul class="phones"><li><a href="tel:+20233972223">0233972223</a></li><li><a href="tel:+20233972224">0233972224</a></li><li><a href="tel:+20233972225">0233972225</a></li><li><a href="tel:+20233972226">0233972226</a></li></ul>
-    <p style="margin-top:10px">WhatsApp: <a href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">01033378351</a></p>
-    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book on WhatsApp</a></div>
+    <p style="margin-top:10px">WhatsApp: Gloria <a href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">01033378351</a> · Queens <a href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">01013270188</a></p>
+    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Gloria</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Queens</a></div>
   </div>
 </div>
 

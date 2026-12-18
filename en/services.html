@@ -213,10 +213,11 @@ button.btn{font-family:inherit;cursor:pointer}
 <body>
 <!-- ==================================================================
      BOOKING LINK SLOT / مكان رابط الحجز
-     أزرار الحجز (.btn-book) بتروح دلوقتي على واتساب:
-       https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20
-     لما صفحة الحجز والدفع تبقى جاهزة: بدّل BOOKING_URL في build.py
-     (سطر واحد بيغذّي كل الصفحات)، أو بدّل الـ href في كل زرار .btn-book.
+     أزرار الحجز (.btn-book) بتفتح واتساب العيادة اللي المريضة تختارها:
+       مركز جلوريا للحقن المجهري: https://wa.me/201033378351
+       مركز كوينز الطبي:          https://wa.me/201013270188
+     كل زرار حجز في صفحة عامة بيطلع نسختين، واحدة لكل عيادة.
+     صفحة العيادة نفسها (gloria/ و queens/) بتستخدم رقمها بس.
      ================================================================== -->
 <header class="site-header">
   <div class="wrap bar">
@@ -238,7 +239,7 @@ button.btn{font-family:inherit;cursor:pointer}
     <h1>Services</h1><p class="en" lang="en">Services</p>
     <p class="lead">Services of a fertility and IVF centre and specialist clinics, with every step explained clearly before you start.</p>
     <div class="grid" style="margin-top:22px"><div class="card" id="online"><h3>Online fertility consultation</h3><p class="en" lang="en">Online fertility consultation</p><p style="margin-top:8px">We review your medical history and your tests, talk through the details without rushing, and give you a clear first step.</p></div><div class="card" id="ivf"><h3>IVF and ICSI consultations</h3><p class="en" lang="en">IVF &amp; ICSI consultation</p><p style="margin-top:8px">An explanation of the treatment stages and the preparation needed before an IVF cycle, and what to expect at each stage.</p></div><div class="card" id="follow"><h3>Follow-up after the consultation</h3><p class="en" lang="en">Follow-up</p><p style="margin-top:8px">Regular follow-up once treatment starts, by phone or online, so you are not on your own at any step.</p></div><div class="card" id="gyn"><h3>Obstetrics and gynaecology clinic</h3><p class="en" lang="en">Obstetrics &amp; Gynaecology</p><p style="margin-top:8px">Professors, consultants and specialists in obstetrics and gynaecology, fertility, endoscopy and IVF.</p><p style="margin-top:8px"><a href="doctors.html">Doctors and their hours</a></p></div><div class="card" id="doppler"><h3>Doppler and 3D ultrasound clinic</h3><p class="en" lang="en">Doppler &amp; 3D ultrasound</p><p style="margin-top:8px">Doppler and 3D ultrasound clinic with the clinic doctors.</p><p style="margin-top:8px"><a href="doctors/mahmoud-karoura.html">Dr Mahmoud Karoura</a> · <a href="doctors/mahmoud-alfy.html">Dr Mahmoud Alfy</a></p></div><div class="card" id="peds"><h3>Paediatrics and neonatology clinic</h3><p class="en" lang="en">Paediatrics &amp; newborn</p><p style="margin-top:8px">Paediatrics and neonatology clinic.</p><p style="margin-top:8px"><a href="doctors/mazhar-ashour.html">Dr Mazhar Ashour</a> · <a href="doctors/walaa-hany.html">Dr Walaa Hany</a></p></div><div class="card" id="andrology"><h3>Male factor clinic</h3><p class="en" lang="en">Men&rsquo;s health</p><p style="margin-top:8px">Male factor clinic with Dr Ahmed Abouseif.</p><p style="margin-top:8px"><a href="doctors/ahmed-abouseif.html">Dr Ahmed Abouseif's profile</a></p></div><div class="card" id="physio"><h3>Women's health physiotherapy</h3><p class="en" lang="en">Women&rsquo;s health physiotherapy</p><p style="margin-top:8px">A first women's health physiotherapy visit has four steps: understanding the complaint and your history, an assessment suited to the case, discussing the plan and follow-up, and regular follow-up for the best results.</p><p style="margin-top:8px">Clinic hours: 3 pm to 8 pm.</p></div></div>
-    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book a consultation on WhatsApp</a><a class="btn btn-line" href="doctors.html">Doctors and their hours</a></div>
+    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Gloria</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Queens</a><a class="btn btn-line" href="doctors.html">Doctors and their hours</a></div>
   </div>
 </section>
 <section class="sec wash">
@@ -247,7 +248,7 @@ button.btn{font-family:inherit;cursor:pointer}
       <h2>Prices</h2><p class="en" lang="en">Pricing</p>
       <p class="price">Online consultation from 1,500 EGP<small lang="en">Online consultation from EGP 1,500</small></p>
       <p>All prices are in Egyptian pounds. We confirm the final price with you on WhatsApp before booking, and no amount is collected without your approval.</p>
-      <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book a consultation</a><a class="btn btn-ghost" href="terms.html">Terms and refunds</a></div>
+      <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book a consultation — Gloria</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book a consultation — Queens</a><a class="btn btn-ghost" href="terms.html">Terms and refunds</a></div>
     </div>
   </div>
 </section>

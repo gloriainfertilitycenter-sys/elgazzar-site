@@ -213,10 +213,11 @@ button.btn{font-family:inherit;cursor:pointer}
 <body>
 <!-- ==================================================================
      BOOKING LINK SLOT / مكان رابط الحجز
-     أزرار الحجز (.btn-book) بتروح دلوقتي على واتساب:
-       https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20
-     لما صفحة الحجز والدفع تبقى جاهزة: بدّل BOOKING_URL في build.py
-     (سطر واحد بيغذّي كل الصفحات)، أو بدّل الـ href في كل زرار .btn-book.
+     أزرار الحجز (.btn-book) بتفتح واتساب العيادة اللي المريضة تختارها:
+       مركز جلوريا للحقن المجهري: https://wa.me/201033378351
+       مركز كوينز الطبي:          https://wa.me/201013270188
+     كل زرار حجز في صفحة عامة بيطلع نسختين، واحدة لكل عيادة.
+     صفحة العيادة نفسها (gloria/ و queens/) بتستخدم رقمها بس.
      ================================================================== -->
 <header class="site-header">
   <div class="wrap bar">
@@ -240,24 +241,27 @@ button.btn{font-family:inherit;cursor:pointer}
     <div class="grid" style="margin-top:22px"><a class="doc" href="doctors/ahmed-elgazzar.html">
   <img src="../assets/doctors/ahmed-elgazzar.jpg" alt="Photo of Ahmed Elgazzar" width="74" height="74" loading="lazy">
   <span class="doc-body"><span class="name">Prof. Dr Ahmed Elgazzar</span><span class="role">Professor of Obstetrics and Gynaecology, Kasr Al Ainy Faculty of Medicine, consultant in operative endoscopy, fertility treatment and IVF</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
-</a><a class="doc" href="doctors/ahmed-salah.html">
-  <img src="../assets/doctors/ahmed-salah.jpg" alt="Photo of Ahmed Salah" width="74" height="74" loading="lazy">
-  <span class="doc-body"><span class="name">Dr Ahmed Salah</span><span class="role">Consultant in obstetrics and gynaecology, fertility and endoscopy</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
-</a><a class="doc" href="doctors/ahmed-abdelwahab.html">
-  <img src="../assets/doctors/ahmed-abdelwahab.jpg" alt="Photo of Ahmed Abdelwahab" width="74" height="74" loading="lazy">
-  <span class="doc-body"><span class="name">Dr Ahmed Abdelwahab</span><span class="role">Specialist in gynaecological surgery, fertility and IVF</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
-</a><a class="doc" href="doctors/mostafa-salah.html">
-  <img src="../assets/doctors/mostafa-salah.jpg" alt="Photo of Mostafa Salah" width="74" height="74" loading="lazy">
-  <span class="doc-body"><span class="name">Dr Mostafa Salah</span><span class="role">Consultant in gynaecological surgery, fertility and IVF</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
-</a><a class="doc" href="doctors/mostafa-hussein.html">
-  <img src="../assets/doctors/mostafa-hussein.jpg" alt="Photo of Mostafa Hussein" width="74" height="74" loading="lazy">
-  <span class="doc-body"><span class="name">Dr Mostafa Hussein</span><span class="role">Specialist in obstetrics and gynaecology, fertility, endoscopy and IVF</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
+</a><a class="doc" href="doctors/ahmed-sameh.html">
+  <img src="../assets/doctors/ahmed-sameh.jpg" alt="Photo of Ahmed Sameh" width="74" height="74" loading="lazy">
+  <span class="doc-body"><span class="name">Dr Ahmed Sameh</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
 </a><a class="doc" href="doctors/mohamed-adel.html">
   <img src="../assets/doctors/mohamed-adel.jpg" alt="Photo of Mohamed Adel" width="74" height="74" loading="lazy">
   <span class="doc-body"><span class="name">Dr Mohamed Adel</span><span class="role">Consultant in obstetrics and gynaecology, fertility and IVF</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
 </a><a class="doc" href="doctors/haitham-khaled.html">
   <img src="../assets/doctors/haitham-khaled.jpg" alt="Photo of Haitham Khaled" width="74" height="74" loading="lazy">
   <span class="doc-body"><span class="name">Dr Haitham Khaled</span><span class="role">Consultant in obstetrics and gynaecology, fertility and endoscopy</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
+</a><a class="doc" href="doctors/mostafa-salah.html">
+  <img src="../assets/doctors/mostafa-salah.jpg" alt="Photo of Mostafa Salah" width="74" height="74" loading="lazy">
+  <span class="doc-body"><span class="name">Dr Mostafa Salah</span><span class="role">Consultant in gynaecological surgery, fertility and IVF</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
+</a><a class="doc" href="doctors/ahmed-salah.html">
+  <img src="../assets/doctors/ahmed-salah.jpg" alt="Photo of Ahmed Salah" width="74" height="74" loading="lazy">
+  <span class="doc-body"><span class="name">Dr Ahmed Salah</span><span class="role">Consultant in obstetrics and gynaecology, fertility and endoscopy</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
+</a><a class="doc" href="doctors/mostafa-hussein.html">
+  <img src="../assets/doctors/mostafa-hussein.jpg" alt="Photo of Mostafa Hussein" width="74" height="74" loading="lazy">
+  <span class="doc-body"><span class="name">Dr Mostafa Hussein</span><span class="role">Specialist in obstetrics and gynaecology, fertility, endoscopy and IVF</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
+</a><a class="doc" href="doctors/ahmed-abdelwahab.html">
+  <img src="../assets/doctors/ahmed-abdelwahab.jpg" alt="Photo of Ahmed Abdelwahab" width="74" height="74" loading="lazy">
+  <span class="doc-body"><span class="name">Dr Ahmed Abdelwahab</span><span class="role">Specialist in gynaecological surgery, fertility and IVF</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
 </a><a class="doc" href="doctors/mazhar-ashour.html">
   <img src="../assets/doctors/mazhar-ashour.jpg" alt="Photo of Mazhar Ashour" width="74" height="74" loading="lazy">
   <span class="doc-body"><span class="name">Dr Mazhar Ashour</span><span class="role">Consultant paediatrician, paediatrics and neonatology</span><span class="pill">Paediatrics and neonatology clinic</span><span class="more">Profile and hours</span></span>
@@ -273,11 +277,8 @@ button.btn{font-family:inherit;cursor:pointer}
 </a><a class="doc" href="doctors/mahmoud-alfy.html">
   <img src="../assets/doctors/mahmoud-alfy.jpg" alt="Photo of Mahmoud Alfy" width="74" height="74" loading="lazy">
   <span class="doc-body"><span class="name">Dr Mahmoud Alfy</span><span class="pill">Doppler and 3D ultrasound clinic</span><span class="more">Profile and hours</span></span>
-</a><a class="doc" href="doctors/ahmed-sameh.html">
-  <img src="../assets/doctors/ahmed-sameh.jpg" alt="Photo of Ahmed Sameh" width="74" height="74" loading="lazy">
-  <span class="doc-body"><span class="name">Dr Ahmed Sameh</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
 </a></div>
-    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book on WhatsApp</a></div>
+    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Gloria</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Queens</a></div>
   </div>
 </section>
 </main>

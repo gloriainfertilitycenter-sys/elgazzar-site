@@ -213,10 +213,11 @@ button.btn{font-family:inherit;cursor:pointer}
 <body>
 <!-- ==================================================================
      BOOKING LINK SLOT / مكان رابط الحجز
-     أزرار الحجز (.btn-book) بتروح دلوقتي على واتساب:
-       https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20
-     لما صفحة الحجز والدفع تبقى جاهزة: بدّل BOOKING_URL في build.py
-     (سطر واحد بيغذّي كل الصفحات)، أو بدّل الـ href في كل زرار .btn-book.
+     أزرار الحجز (.btn-book) بتفتح واتساب العيادة اللي المريضة تختارها:
+       مركز جلوريا للحقن المجهري: https://wa.me/201033378351
+       مركز كوينز الطبي:          https://wa.me/201013270188
+     كل زرار حجز في صفحة عامة بيطلع نسختين، واحدة لكل عيادة.
+     صفحة العيادة نفسها (gloria/ و queens/) بتستخدم رقمها بس.
      ================================================================== -->
 <header class="site-header">
   <div class="wrap bar">
@@ -240,7 +241,7 @@ button.btn{font-family:inherit;cursor:pointer}
       <h1 style="margin-top:12px">Prof. Dr Ahmed Elgazzar</h1>
       <p class="en" lang="en">Professor of Obstetrics &amp; Gynaecology</p>
       <p class="lead">Consultant in operative endoscopy, fertility treatment and IVF.</p>
-      <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book with Dr Ahmed Elgazzar</a><a class="btn btn-ghost" href="#clinics">Clinics and hours</a></div>
+      <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book with Dr Elgazzar — Gloria</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book with Dr Elgazzar — Queens</a><a class="btn btn-ghost" href="#clinics">Clinics and hours</a></div>
       <p class="hero-note">Online consultation from 1,500 EGP</p>
     </div>
     <img class="hero-portrait" src="../assets/doctors/ahmed-elgazzar.jpg" alt="Photo of Ahmed Elgazzar" width="250" height="250">
@@ -252,7 +253,7 @@ button.btn{font-family:inherit;cursor:pointer}
     <div class="grid">
       <div class="card"><h3>Specialty and title</h3><ul class="creds"><li>Professor of Obstetrics and Gynaecology, Kasr Al Ainy Faculty of Medicine</li><li>Consultant in operative endoscopy</li><li>Fertility treatment and IVF</li></ul></div>
       <div class="card"><h3>Services</h3><p>Fertility consultation, IVF and ICSI, operative endoscopy, and follow-up after the consultation.</p><p style="margin-top:10px"><a href="services.html">All services</a></p></div>
-      <div class="card"><h3>Booking</h3><p>WhatsApp is the fastest way to book, and the final price is confirmed before booking. If you have a question about lab tests, send it to the clinic from the inquiries page.</p><div class="btns" style="margin-top:12px"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book on WhatsApp</a><a class="btn btn-line" href="inquiries.html">Inquiries</a></div></div>
+      <div class="card"><h3>Booking</h3><p>WhatsApp is the fastest way to book, and the final price is confirmed before booking. If you have a question about lab tests, send it to the clinic from the inquiries page.</p><div class="btns" style="margin-top:12px"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Gloria</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Queens</a><a class="btn btn-line" href="inquiries.html">Inquiries</a></div></div>
     </div>
   </div>
 </section>
@@ -280,15 +281,15 @@ button.btn{font-family:inherit;cursor:pointer}
 <section class="sec">
   <div class="wrap">
     <div class="head"><h2>Our team</h2><p class="en" lang="en">The team</p><p class="lead">Alongside the doctor, a team of consultants and specialists in obstetrics and gynaecology, paediatrics and neonatology, male factor, and Doppler and 3D ultrasound.</p></div>
-    <div class="grid"><a class="doc" href="doctors/ahmed-salah.html">
+    <div class="grid"><a class="doc" href="doctors/mostafa-salah.html">
+  <img src="../assets/doctors/mostafa-salah.jpg" alt="Photo of Mostafa Salah" width="74" height="74" loading="lazy">
+  <span class="doc-body"><span class="name">Dr Mostafa Salah</span><span class="role">Consultant in gynaecological surgery, fertility and IVF</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
+</a><a class="doc" href="doctors/ahmed-salah.html">
   <img src="../assets/doctors/ahmed-salah.jpg" alt="Photo of Ahmed Salah" width="74" height="74" loading="lazy">
   <span class="doc-body"><span class="name">Dr Ahmed Salah</span><span class="role">Consultant in obstetrics and gynaecology, fertility and endoscopy</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
 </a><a class="doc" href="doctors/ahmed-abdelwahab.html">
   <img src="../assets/doctors/ahmed-abdelwahab.jpg" alt="Photo of Ahmed Abdelwahab" width="74" height="74" loading="lazy">
   <span class="doc-body"><span class="name">Dr Ahmed Abdelwahab</span><span class="role">Specialist in gynaecological surgery, fertility and IVF</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
-</a><a class="doc" href="doctors/mostafa-salah.html">
-  <img src="../assets/doctors/mostafa-salah.jpg" alt="Photo of Mostafa Salah" width="74" height="74" loading="lazy">
-  <span class="doc-body"><span class="name">Dr Mostafa Salah</span><span class="role">Consultant in gynaecological surgery, fertility and IVF</span><span class="pill">Obstetrics and gynaecology clinic</span><span class="more">Profile and hours</span></span>
 </a></div>
     <div class="btns"><a class="btn btn-line" href="doctors.html">All doctors and their hours</a></div>
   </div>
@@ -299,7 +300,7 @@ button.btn{font-family:inherit;cursor:pointer}
       <h2>Online consultation from 1,500 EGP</h2>
       <p class="en" lang="en">Online consultation from EGP 1,500</p>
       <p>We confirm the final price with you on WhatsApp before booking, and no amount is collected without your approval.</p>
-      <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book a consultation</a><a class="btn btn-ghost" href="terms.html">Terms and refunds</a></div>
+      <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book a consultation — Gloria</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book a consultation — Queens</a><a class="btn btn-ghost" href="terms.html">Terms and refunds</a></div>
     </div>
   </div>
 </section>
@@ -311,8 +312,8 @@ button.btn{font-family:inherit;cursor:pointer}
 <div class="branch"><h4>Gloria Infertility Center</h4><p>Al Bustan Mall - Sixth Touristic Zone - Dahshour link road - 6th of October</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Mall%20El-Bustan%2C%20Waslet%20Dahshur%20Rd%2C%206th%20of%20October%20City%2C%20Giza">Open the location in Maps</a></div><div class="branch"><h4>Queens Medical Center</h4><p>242 Main Haram Street, opposite Cairo Mall, above Safari 2000 Cafe, first floor, Haram, Giza</p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=242%20Haram%20Street%2C%20opposite%20Cairo%20Mall%2C%20Haram%2C%20Giza">Open the location in Maps</a></div>  </div>
   <div class="card"><h3>Phone and WhatsApp <span class="en" lang="en">Phone &amp; WhatsApp</span></h3>
     <ul class="phones"><li><a href="tel:+20233972223">0233972223</a></li><li><a href="tel:+20233972224">0233972224</a></li><li><a href="tel:+20233972225">0233972225</a></li><li><a href="tel:+20233972226">0233972226</a></li></ul>
-    <p style="margin-top:10px">WhatsApp: <a href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">01033378351</a></p>
-    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">Book on WhatsApp</a></div>
+    <p style="margin-top:10px">WhatsApp: Gloria <a href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">01033378351</a> · Queens <a href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">01013270188</a></p>
+    <div class="btns"><a class="btn btn-wa btn-book" href="https://wa.me/201033378351?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Gloria</a><a class="btn btn-wa btn-book" href="https://wa.me/201013270188?text=Hello%2C%20I%20would%20like%20to%20book%0ADoctor%3A%20Dr%20Ahmed%20Elgazzar%0AName%3A%20%0APhone%3A%20%0APreferred%20day%3A%20">WhatsApp Queens</a></div>
   </div>
 </div>
 
