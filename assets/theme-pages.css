@@ -260,3 +260,16 @@ html[lang="en"] .en{letter-spacing:.16em}
   font-weight:600;color:var(--navy);background:var(--cream);padding:9px 15px;line-height:1.6}
 .clinic-card .team-line{font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-deep);margin:0}
 .clinic-card .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:4px}
+
+/* ---------- Queens clinic hours ---------- */
+.hours-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(32px,5vw,72px);margin-top:8px}
+.hours-card{padding:22px 0;border-top:1px solid var(--line)}
+.hours-card h3{font-family:var(--sans);font-weight:600;font-size:.78rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--gold-deep);margin:0 0 14px}
+.hrows{list-style:none;margin:0;padding:0}
+.hrows li{padding:11px 0;border-bottom:1px dotted var(--line)}
+.hrows li:last-child{border-bottom:0}
+.hrows a,.hrows .nm{display:block;font-weight:600;color:var(--ink);text-decoration:none;font-size:.97rem;margin-bottom:3px}
+.hrows a:hover{color:var(--gold-deep)}
+.hrows .hrs{display:block;color:var(--muted);font-size:.9rem;line-height:1.8}
+@media(max-width:820px){.hours-grid{grid-template-columns:1fr;gap:0}}
