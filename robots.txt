@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /previews/
+Disallow: /card.html
+Disallow: /en/card.html
+
+Sitemap: https://elgazzarmedical.com/sitemap.xml

@@ -14,7 +14,7 @@
   --line:#E4DACA;
   --line-dark:rgba(247,241,229,.18);
   --maxw:1160px;
-  --serif:'Amiri','Times New Roman',Georgia,serif;
+  --serif:'Naskh','Amiri','Times New Roman',Georgia,serif;
   --sans:'PlexArabic',system-ui,-apple-system,'SF Arabic','Segoe UI',Tahoma,'Noto Sans Arabic',sans-serif;
 }
 
@@ -169,7 +169,7 @@ html[dir="rtl"] .inst-en{text-align:right}
 .founder .role{margin-top:12px;color:var(--muted);font-size:.98rem;line-height:1.9;max-width:38em}
 .founder .link-gold{margin-top:20px}
 .doc-grid{display:grid;gap:clamp(26px,3vw,40px);margin-top:clamp(32px,4vw,52px)}
-@media(min-width:560px){.doc-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:400px){.doc-grid{grid-template-columns:1fr 1fr}}
 @media(min-width:900px){.doc-grid{grid-template-columns:repeat(4,1fr)}}
 .doc img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 15%;filter:saturate(.96)}
 .doc h3{font-size:1.12rem;margin-top:16px;line-height:1.5}

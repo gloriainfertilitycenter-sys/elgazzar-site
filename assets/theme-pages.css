@@ -1,0 +1,262 @@
+/* Elgazzar Medical Group — inner pages skin
+   Sits on top of theme.css and dresses the site's existing page structure
+   in the 2026 identity: navy, cream, gold, serif display, hairlines, no boxes. */
+
+body{background:var(--ivory)}
+
+/* ---------- page head ---------- */
+.crumbs{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  padding-block:26px 16px;font-size:.78rem;letter-spacing:.06em;color:var(--muted);
+  border-bottom:1px solid var(--line);
+}
+.crumbs a{color:var(--gold-deep);font-weight:600}
+.crumbs a:hover{color:var(--navy)}
+.crumbs span[aria-hidden],.crumbs span:not(:last-child){color:#A9A093}
+
+.sec{padding-block:clamp(46px,6vw,86px);background:var(--ivory)}
+.sec.wash,.sec.mint{background:var(--cream)}
+.sec.navy{background:var(--navy)}
+.crumbs + .sec{padding-top:clamp(20px,2.6vw,34px)}
+
+.sec h1{
+  font-family:var(--serif);font-weight:700;color:var(--navy);
+  font-size:clamp(1.95rem,4vw,2.9rem);line-height:1.35;margin:0;
+}
+html[lang="en"] .sec h1{line-height:1.15;font-size:clamp(2rem,3.8vw,2.8rem)}
+.sec h2{font-family:var(--serif);font-weight:700;color:var(--navy);font-size:clamp(1.45rem,2.6vw,2.05rem);line-height:1.4;margin:0}
+html[lang="en"] .sec h2{line-height:1.2}
+.sec h3{font-family:var(--serif);font-weight:700;color:var(--navy);font-size:1.16rem;line-height:1.5;margin:0}
+.sec h4{font-family:var(--serif);font-weight:700;color:var(--navy);font-size:1.02rem;line-height:1.5;margin:0}
+.sec p{color:var(--ink)}
+.head{margin-bottom:clamp(26px,3vw,40px)}
+
+/* the small English line that follows a heading: gold overline */
+.en{
+  display:inline-block;font-family:var(--sans);font-weight:600;
+  font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--gold-deep);direction:ltr;text-align:start;margin-top:6px;
+}
+html[dir="rtl"] .en{text-align:right}
+html[dir="ltr"] .en{text-align:left}
+html[lang="ar"] .en{letter-spacing:.14em}
+h1 + .en{display:block;margin-top:10px;margin-bottom:0}
+.sec .lead{
+  margin-top:20px;color:var(--muted);font-size:1.02rem;line-height:2;max-width:42em;
+}
+h1 + .en + .lead{margin-top:16px}
+
+/* ---------- generic card grid, de-boxed ---------- */
+.grid{display:grid;gap:clamp(24px,3vw,40px)}
+@media(min-width:620px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{
+  background:transparent;border:0;border-top:1px solid var(--line);
+  border-radius:0;box-shadow:none;padding:22px 0 0;display:block;color:inherit;
+}
+.card:hover{border-color:var(--gold-soft)}
+.card p{margin-top:12px;color:var(--muted);font-size:.95rem;line-height:1.9}
+.card .en{margin-top:2px}
+
+/* ---------- buttons ---------- */
+.btn{border-radius:2px;min-height:0}
+.btn-wa{background:var(--gold);color:#101B28;border-color:var(--gold)}
+.btn-wa:hover{background:#D2B689;border-color:#D2B689}
+.btn-line{background:transparent;border:1px solid var(--gold);color:var(--navy)}
+.btn-line:hover{background:rgba(194,163,113,.1)}
+.btn-ghost{border-color:rgba(247,241,229,.4);color:#F4EEE2}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btns .btn{flex:0 1 auto}
+.more{
+  display:inline-flex;align-items:center;gap:8px;margin-top:14px;
+  font-size:.86rem;font-weight:600;color:var(--navy);
+  border-bottom:1px solid var(--gold);padding-bottom:3px;
+}
+.card:hover .more{color:var(--gold-deep)}
+
+/* ---------- condition index ---------- */
+.cond-grid{display:grid;gap:0;border-top:1px solid var(--line);margin-top:clamp(26px,3vw,40px)}
+@media(min-width:640px){.cond-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.cond-grid{grid-template-columns:1fr 1fr 1fr;column-gap:clamp(24px,3vw,44px)}}
+.cond-card{
+  display:flex;flex-direction:column;gap:6px;background:transparent;border:0;
+  border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;
+  padding-block:18px;color:inherit;
+}
+.cond-card:hover{border-bottom-color:var(--gold)}
+.cond-name{font-family:var(--serif);font-weight:700;color:var(--navy);font-size:1.06rem;line-height:1.5}
+.cond-sum{color:var(--muted);font-size:.88rem;line-height:1.85}
+.cond-card .more{margin-top:4px;font-size:.82rem;border-bottom:0;color:var(--gold-deep)}
+
+/* ---------- doctors ---------- */
+.doc{
+  display:flex;align-items:flex-start;gap:16px;padding-block:20px;
+  border-top:1px solid var(--line);color:inherit;
+}
+.grid .doc{border-top:0;padding-block:0;flex-direction:column;gap:0}
+.doc img{
+  width:74px;height:74px;flex:0 0 auto;object-fit:cover;object-position:50% 12%;
+  aspect-ratio:1;border-radius:0;filter:saturate(.96);
+}
+.grid .doc img{width:100%;height:auto;aspect-ratio:1;object-position:50% 50%}
+.doc-body{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.grid .doc-body{margin-top:16px;flex:1}
+.grid .doc .more{margin-top:auto;padding-top:12px}
+.doc .name{font-family:var(--serif);font-weight:700;color:var(--navy);font-size:1.12rem;line-height:1.5}
+.doc .role{color:var(--muted);font-size:.88rem;line-height:1.8;margin-top:6px}
+.doc .pill{margin-top:10px}
+.doc:hover .name{color:var(--gold-deep)}
+.doc .more{margin-top:12px;font-size:.84rem}
+
+.pill{
+  display:inline-block;font-family:var(--sans);font-weight:600;font-size:.72rem;
+  letter-spacing:.08em;color:var(--gold-deep);background:transparent;
+  border:0;border-radius:0;padding:0;
+}
+
+/* ---------- doctor profile ---------- */
+.profile{display:grid;gap:clamp(26px,4vw,52px);align-items:start}
+@media(min-width:780px){.profile{grid-template-columns:320px 1fr}}
+.portrait{
+  width:100%;max-width:320px;height:auto;aspect-ratio:1;object-fit:cover;
+  object-position:50% 50%;border-radius:0;background:var(--cream);
+}
+.profile .role{margin-top:14px;color:var(--muted);font-size:1rem;line-height:1.95;max-width:38em}
+.profile .works{margin-top:16px;font-size:.94rem;color:var(--muted)}
+.profile .works a{color:var(--navy);border-bottom:1px solid var(--gold)}
+.profile .note{margin-top:18px}
+.sec .sched-h{margin-top:clamp(32px,4vw,46px)}
+.sched-h + .en{margin-top:4px}
+.sched{margin-top:18px;border-top:1px solid var(--line)}
+.sched li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;padding-block:14px;border-bottom:1px solid var(--line);font-size:.96rem}
+.sched .day{color:var(--ink)}
+.sched .time{color:var(--gold-deep);font-weight:600;font-variant-numeric:tabular-nums}
+
+.book-opts{display:grid;gap:clamp(20px,2.6vw,34px);margin-top:22px}
+@media(min-width:620px){.book-opts{grid-template-columns:1fr 1fr}}
+.book-opt{padding-top:20px;border-top:1px solid var(--line)}
+.book-opt h3{font-size:1.1rem}
+.book-opt .en{display:block;margin-top:2px}
+.book-opt .btn{display:flex;justify-content:center;margin-top:10px;margin-inline-end:0}
+.book-opt.urgent h3{color:var(--gold-deep)}
+
+/* ---------- notices ---------- */
+.note{
+  margin-top:22px;padding:18px 20px;background:var(--cream);
+  border-inline-start:2px solid var(--gold);color:var(--muted);
+  font-size:.92rem;line-height:1.95;max-width:46em;
+}
+.draft{
+  margin-top:24px;padding:18px 20px;background:#FBF4E4;
+  border-inline-start:2px solid var(--gold-deep);color:#5C4A22;
+  font-size:.93rem;line-height:1.95;font-weight:500;
+}
+
+/* ---------- credential lists ---------- */
+.creds{margin-top:14px}
+.creds li{
+  position:relative;padding-inline-start:1.15em;margin-top:8px;
+  color:var(--muted);font-size:.95rem;line-height:1.9;
+}
+.creds li::before{content:"—";position:absolute;inset-inline-start:0;color:var(--gold)}
+.card ol,.card ul:not(.creds):not(.phones){margin-top:14px;counter-reset:li}
+.card ol li{
+  position:relative;padding-inline-start:1.5em;margin-top:10px;
+  color:var(--muted);font-size:.95rem;line-height:1.9;counter-increment:li;
+}
+.card ol li::before{
+  content:counter(li);position:absolute;inset-inline-start:0;top:0;
+  color:var(--gold-deep);font-family:var(--serif);font-weight:700;font-size:.9rem;
+}
+
+/* ---------- contact blocks ---------- */
+.contact-grid{display:grid;gap:clamp(24px,3vw,40px)}
+@media(min-width:820px){.contact-grid{grid-template-columns:1fr 1fr}}
+.card.addr h3 span.en,.card h3 span.en{display:block;margin-top:6px}
+.branch{padding-top:16px;margin-top:16px;border-top:1px solid var(--line)}
+.branch:first-of-type{border-top:0;margin-top:10px;padding-top:0}
+.branch p{margin-top:8px}
+.maplink{
+  display:inline-block;margin-top:10px;font-size:.86rem;font-weight:600;
+  color:var(--navy);border-bottom:1px solid var(--gold);padding-bottom:2px;
+}
+.maplink:hover{color:var(--gold-deep)}
+.phones{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:14px;direction:ltr}
+.phones li{font-variant-numeric:tabular-nums}
+.phones a:hover{color:var(--gold-deep)}
+
+/* ---------- inquiry accordions ---------- */
+.ask{border-top:1px solid var(--line)}
+.ask:last-of-type{border-bottom:1px solid var(--line)}
+.ask summary{
+  display:flex;flex-direction:column;gap:4px;padding-block:18px;cursor:pointer;
+  font-family:var(--serif);font-weight:700;color:var(--navy);font-size:1.06rem;line-height:1.5;
+  list-style:none;
+}
+.ask summary::-webkit-details-marker{display:none}
+.ask summary::after{
+  content:"+";position:absolute;inset-inline-start:0;color:var(--gold);font-weight:400;
+}
+.ask summary{position:relative;padding-inline-start:30px}
+.ask[open] summary::after{content:"–"}
+.ask summary:hover{color:var(--gold-deep)}
+.ask .who{
+  font-family:var(--sans);font-weight:400;font-size:.84rem;color:var(--muted);line-height:1.8;
+}
+.ask-form{padding-block:4px 22px}
+.ask-form label{
+  display:block;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--gold-deep);font-weight:600;margin-bottom:10px;
+}
+html[lang="ar"] .ask-form label{letter-spacing:.04em;font-size:.82rem}
+.ask-form textarea,.ask-form input{
+  width:100%;background:var(--cream);border:1px solid var(--line);border-radius:2px;
+  padding:14px 16px;color:var(--ink);font-family:var(--sans);font-size:1rem;line-height:1.9;
+  resize:vertical;
+}
+.ask-form textarea:focus,.ask-form input:focus{border-color:var(--gold);outline:none}
+.hint{margin-top:14px;font-size:.82rem;color:var(--muted);line-height:1.85;max-width:44em}
+
+/* ---------- services band ---------- */
+.band{
+  background:var(--navy);color:#C9C2B3;padding-block:clamp(50px,6vw,84px);
+}
+/* a band nested inside .wrap should still run to the page edges */
+.wrap > .band{
+  margin-inline:calc(-1 * clamp(18px,4vw,40px));
+  padding-inline:clamp(18px,4vw,40px);
+}
+.band h2{color:#FBF7EE}
+.band .price{
+  margin-top:16px;font-family:var(--serif);font-size:clamp(1.15rem,1.9vw,1.45rem);color:var(--gold-soft);
+}
+.band p.note{background:transparent;border:0;padding:0;margin-top:14px;color:#A9A395;font-size:.94rem;max-width:34em}
+.band .btn-line{border-color:var(--gold);color:#F4EEE2}
+.band .btn-wa{color:#101B28}
+
+/* ---------- misc ---------- */
+.sec .rule{width:52px;height:1px;background:var(--gold);margin-bottom:22px}
+html[lang="en"] .lead,html[lang="en"] p,html[lang="en"] h1,html[lang="en"] h2,
+html[lang="en"] h3,html[lang="en"] h4,html[lang="en"] li{text-align:start}
+html[lang="en"] .en{letter-spacing:.16em}
+
+/* ---------- doctor card grids ---------- */
+.grid.docs{grid-template-columns:1fr 1fr;column-gap:clamp(16px,3vw,32px);row-gap:clamp(24px,3vw,40px)}
+@media(min-width:900px){.grid.docs{grid-template-columns:repeat(4,1fr)}}
+.grid.docs .doc{display:flex;flex-direction:column;height:100%}
+
+/* ---------- clinics overview ---------- */
+.clinics{display:grid;gap:clamp(22px,3vw,40px);margin-top:28px}
+@media(min-width:800px){.clinics{grid-template-columns:1fr 1fr}}
+.clinic-card{display:flex;flex-direction:column;gap:14px;padding-top:22px;border-top:1px solid var(--line)}
+.clinic-head{display:flex;align-items:center;gap:14px}
+.clinic-logo{width:54px;height:54px;object-fit:contain;flex:0 0 auto}
+.clinic-head h3{font-family:var(--serif);font-size:1.16rem;color:var(--navy);margin:0;line-height:1.4}
+.clinic-head .en{margin-top:2px;display:block}
+.clinic-card .branch h4{font-family:var(--sans);font-weight:600;font-size:.7rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--gold-deep);margin:0 0 5px}
+.clinic-card .branch p{color:var(--muted);font-size:.95rem;line-height:1.9;margin:0}
+.clinic-card .pill{display:inline-block;align-self:flex-start;font-family:var(--sans);font-size:.82rem;
+  font-weight:600;color:var(--navy);background:var(--cream);padding:9px 15px;line-height:1.6}
+.clinic-card .team-line{font-family:var(--sans);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-deep);margin:0}
+.clinic-card .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:4px}
