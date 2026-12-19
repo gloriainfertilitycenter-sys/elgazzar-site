@@ -1,0 +1,4 @@
+# Cloudflare Pages response headers.
+# HSTS only: no preload, so this can be undone later if it ever needs to be.
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
